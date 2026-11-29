@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{B459DF7F-6C12-4667-9DF1-CE91EB18C44E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AktisMed.Api", "src\AktisMed.Api\AktisMed.Api.csproj", "{291AE68E-28F3-470A-8589-51084C6288C4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AktisMed.Application", "src\AktisMed.Application\AktisMed.Application.csproj", "{929ECDE7-7521-42BC-9E6E-666D833A8953}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AktisMed.Domain", "src\AktisMed.Domain\AktisMed.Domain.csproj", "{CDAA01E0-AF36-4BD9-9413-8F5C4BDA8466}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AktisMed.Infrastructure", "src\AktisMed.Infrastructure\AktisMed.Infrastructure.csproj", "{4EB89DEE-6A88-4F10-8CAB-FD4DA75D9666}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{668DE543-1082-4231-801A-C429E637EA7F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AktisMed.UnitTests", "tests\AktisMed.UnitTests\AktisMed.UnitTests.csproj", "{E8D7BF6F-5CC2-48B7-A87A-3E60B458B52C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{291AE68E-28F3-470A-8589-51084C6288C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{291AE68E-28F3-470A-8589-51084C6288C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{291AE68E-28F3-470A-8589-51084C6288C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{291AE68E-28F3-470A-8589-51084C6288C4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{929ECDE7-7521-42BC-9E6E-666D833A8953}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{929ECDE7-7521-42BC-9E6E-666D833A8953}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{929ECDE7-7521-42BC-9E6E-666D833A8953}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{929ECDE7-7521-42BC-9E6E-666D833A8953}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CDAA01E0-AF36-4BD9-9413-8F5C4BDA8466}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CDAA01E0-AF36-4BD9-9413-8F5C4BDA8466}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CDAA01E0-AF36-4BD9-9413-8F5C4BDA8466}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CDAA01E0-AF36-4BD9-9413-8F5C4BDA8466}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4EB89DEE-6A88-4F10-8CAB-FD4DA75D9666}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4EB89DEE-6A88-4F10-8CAB-FD4DA75D9666}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4EB89DEE-6A88-4F10-8CAB-FD4DA75D9666}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4EB89DEE-6A88-4F10-8CAB-FD4DA75D9666}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E8D7BF6F-5CC2-48B7-A87A-3E60B458B52C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E8D7BF6F-5CC2-48B7-A87A-3E60B458B52C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E8D7BF6F-5CC2-48B7-A87A-3E60B458B52C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E8D7BF6F-5CC2-48B7-A87A-3E60B458B52C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{291AE68E-28F3-470A-8589-51084C6288C4} = {B459DF7F-6C12-4667-9DF1-CE91EB18C44E}
+		{929ECDE7-7521-42BC-9E6E-666D833A8953} = {B459DF7F-6C12-4667-9DF1-CE91EB18C44E}
+		{CDAA01E0-AF36-4BD9-9413-8F5C4BDA8466} = {B459DF7F-6C12-4667-9DF1-CE91EB18C44E}
+		{4EB89DEE-6A88-4F10-8CAB-FD4DA75D9666} = {B459DF7F-6C12-4667-9DF1-CE91EB18C44E}
+		{E8D7BF6F-5CC2-48B7-A87A-3E60B458B52C} = {668DE543-1082-4231-801A-C429E637EA7F}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "backend", "backend", "{538F9E68-87F5-4B03-98A6-78732597E526}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{912C6302-3EF7-402D-96C2-735B173C1777}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AktisMed.Domain", "backend\src\AktisMed.Domain\AktisMed.Domain.csproj", "{3EF21C31-FE8F-4B30-82ED-6B0856D68549}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AktisMed.Application", "backend\src\AktisMed.Application\AktisMed.Application.csproj", "{489CA65F-7269-479C-B850-6253026F6A90}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AktisMed.Infrastructure", "backend\src\AktisMed.Infrastructure\AktisMed.Infrastructure.csproj", "{75A3C8F3-62D4-4A42-92D3-C8580BB68A73}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AktisMed.Api", "backend\src\AktisMed.Api\AktisMed.Api.csproj", "{14E60F3A-F8A0-4CAF-A7F1-257AAE648117}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{EC6F089E-8DB9-40A5-8AA6-7124372637BB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AktisMed.UnitTests", "backend\tests\AktisMed.UnitTests\AktisMed.UnitTests.csproj", "{ECFAD11E-6276-4085-BA2E-BCE29018F484}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3EF21C31-FE8F-4B30-82ED-6B0856D68549}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3EF21C31-FE8F-4B30-82ED-6B0856D68549}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3EF21C31-FE8F-4B30-82ED-6B0856D68549}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3EF21C31-FE8F-4B30-82ED-6B0856D68549}.Release|Any CPU.Build.0 = Release|Any CPU
+		{489CA65F-7269-479C-B850-6253026F6A90}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{489CA65F-7269-479C-B850-6253026F6A90}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{489CA65F-7269-479C-B850-6253026F6A90}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{489CA65F-7269-479C-B850-6253026F6A90}.Release|Any CPU.Build.0 = Release|Any CPU
+		{75A3C8F3-62D4-4A42-92D3-C8580BB68A73}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75A3C8F3-62D4-4A42-92D3-C8580BB68A73}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75A3C8F3-62D4-4A42-92D3-C8580BB68A73}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75A3C8F3-62D4-4A42-92D3-C8580BB68A73}.Release|Any CPU.Build.0 = Release|Any CPU
+		{14E60F3A-F8A0-4CAF-A7F1-257AAE648117}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14E60F3A-F8A0-4CAF-A7F1-257AAE648117}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{14E60F3A-F8A0-4CAF-A7F1-257AAE648117}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{14E60F3A-F8A0-4CAF-A7F1-257AAE648117}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ECFAD11E-6276-4085-BA2E-BCE29018F484}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ECFAD11E-6276-4085-BA2E-BCE29018F484}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ECFAD11E-6276-4085-BA2E-BCE29018F484}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ECFAD11E-6276-4085-BA2E-BCE29018F484}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{912C6302-3EF7-402D-96C2-735B173C1777} = {538F9E68-87F5-4B03-98A6-78732597E526}
+		{3EF21C31-FE8F-4B30-82ED-6B0856D68549} = {912C6302-3EF7-402D-96C2-735B173C1777}
+		{489CA65F-7269-479C-B850-6253026F6A90} = {912C6302-3EF7-402D-96C2-735B173C1777}
+		{75A3C8F3-62D4-4A42-92D3-C8580BB68A73} = {912C6302-3EF7-402D-96C2-735B173C1777}
+		{14E60F3A-F8A0-4CAF-A7F1-257AAE648117} = {912C6302-3EF7-402D-96C2-735B173C1777}
+		{EC6F089E-8DB9-40A5-8AA6-7124372637BB} = {538F9E68-87F5-4B03-98A6-78732597E526}
+		{ECFAD11E-6276-4085-BA2E-BCE29018F484} = {EC6F089E-8DB9-40A5-8AA6-7124372637BB}
+	EndGlobalSection
+EndGlobal
