@@ -103,6 +103,7 @@ public sealed class ClinicaService(
 
         dto.Cnpj = DocumentoNacional.Normalizar(dto.Cnpj);
         dto.AdminCpf = DocumentoNacional.Normalizar(dto.AdminCpf);
+        dto.Cep = dto.Cep is null ? null : string.Concat(dto.Cep.Where(c => c is >= '0' and <= '9'));
         if (!DocumentoNacional.CnpjValido(dto.Cnpj))
             throw new ValidacaoException("CNPJ inválido.");
         if (!DocumentoNacional.CpfValido(dto.AdminCpf))
