@@ -102,7 +102,7 @@ create table public.clinicas (
 create table public.tiss_cbos (
   id bigint generated always as identity primary key,
   clinica_id uuid references public.clinicas(id) on delete cascade,
-  codigo varchar(7) not null check (codigo ~ '^[0-9]{7}$'),
+  codigo varchar(6) not null check (codigo ~ '^[0-9]{6}$'),
   descricao text not null,
   ativo boolean not null default true,
   unique (clinica_id, id),

@@ -8,10 +8,11 @@ namespace AktisMed.Infrastructure.Seguranca;
 
 public sealed class RequestContextMiddleware(
     RequestDelegate next,
-    ConexaoFactory conexaoFactory,
-    Application.Abstractions.IUsuarioContexto usuarioContexto)
+    ConexaoFactory conexaoFactory)
 {
-    public async Task InvokeAsync(HttpContext context)
+    public async Task InvokeAsync(
+        HttpContext context,
+        Application.Abstractions.IUsuarioContexto usuarioContexto)
     {
         if (context.User.Identity?.IsAuthenticated == true)
         {
